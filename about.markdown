@@ -19,6 +19,10 @@ permalink: /
 <h3>Publications</h3>
 <ul style="padding-left: 20px; list-style-type: none;">
   <li style="margin-bottom: 10px;">
+    Handbook of Bayesian Deep Learning<br>
+    <a href="https://bdlbook.org/frontmatter/authors/">BayesAI Consortium</a> — <em>preprint, 2026</em> [<a href="https://publikationen.bibliothek.kit.edu/1000198426">KITopen</a>] [<a href="https://doi.org/10.5281/zenodo.22086450">DOI</a>]
+  </li>
+  <li style="margin-bottom: 10px;">
     Bayesian meta-learning for modeling Alzheimer's disease progression<br>
     Clara Hoffmann & Nadja Klein — <em>preprint, 2026</em> [<a href="https://arxiv.org/abs/2606.02228">arXiv</a>]
   </li>
