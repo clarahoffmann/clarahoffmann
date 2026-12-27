@@ -7,10 +7,10 @@ permalink: /
   <img src="https://clarahoffmann.github.io/clarahoffmann/images/profile/clara_photo.jpg"
        alt="Clara Hoffmann"
        style="float: left; margin-right: 40px; max-width: 50%;">
-  I'm a PhD candidate at the <em><a href="https://www.scc.kit.edu/en/research/mbd.php">Methods for Big Data</a></em> group at the Karlsruhe Institute of Technology (KIT).
+  I'm a PhD candidate in the <em><a href="https://www.scc.kit.edu/en/research/mbd.php">Methods for Big Data</a></em> group at the Karlsruhe Institute of Technology (KIT).
   I obtained a Master's in Statistics and a Bachelor's in Economics at Humboldt University in Berlin. Before returning to academia, I worked as an ML Engineer with Synthetic Aperture Radar (SAR) data. 
 <p>
-  My work revolves around (partially) Bayesian neural networks: how to estimate them, how they quantify uncertainty and when it's best to apply them. I'm interested in active sensor data, such as MRI or SAR data.
+  My work revolves around (partially) Bayesian neural networks: how to estimate them, how they quantify uncertainty and when it's best to apply them. I'm interested in active sensor data, such as Magnetic Resonance Imaging (MRI) and Synthetic Aperture Radar (SAR) data.
 </p>
 
 
